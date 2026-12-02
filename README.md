@@ -1,15 +1,14 @@
 # Jigsaw Toxic Comment Classification
 
-Current status: **Phase 0 — project initialization and environment setup**.
+目前進度為 **Phase 1 已完成**。
 
-本專案為機器學習期末作業，預計研究英文留言的多標籤毒性分類。
-目前僅完成專案、Git、Python 與 GPU 環境設定；資料集下載、資料處理、TextCNN、SSM 與正式訓練均尚未開始。
+本專案研究英文留言的多標籤毒性分類。Phase 1 建立固定開發切分，完成四個傳統基準、自訂 TextCNN、驗證集錯誤分析及推論一致性檢查。官方 test 保留至後續獨立評估。
 
 ## Dataset source
 
 [peu123/Jigsaw-Toxic-Comments on Hugging Face](https://huggingface.co/datasets/peu123/Jigsaw-Toxic-Comments)
 
-此處僅記錄來源；Phase 0 不下載或讀取資料集。
+原始 CSV 壓縮檔固定在 revision `1660822c99da5227885af8ba3c72b3e7ca592359`。下載程式校驗來源檔案並保留原始位元組。
 
 ## Hardware and environment
 
@@ -72,40 +71,57 @@ or reuse another project's virtual environment.
 [Official PyTorch installation instructions](https://pytorch.org/get-started/previous-versions/)
 and [CUDA 12.8 wheels](https://download.pytorch.org/whl/cu128/torch/).
 
-## Structure
+## 重跑 Phase 1
 
-```text
-jigsaw-toxic-classification/
-├── .git/
-├── .venv/                        # ignored; independent Python environment
-├── configs/
-│   └── .gitkeep
-├── data/
-│   ├── raw/.gitkeep
-│   ├── processed/.gitkeep
-│   └── splits/.gitkeep
-├── src/
-│   └── models/.gitkeep
-├── scripts/
-│   └── check_environment.py
-├── tests/
-│   └── .gitkeep
-├── outputs/
-│   └── .gitkeep
-├── checkpoints/                  # ignored; created locally
-├── docs/
-│   ├── environment.md
-│   └── wsl-system.txt
-├── .gitignore
-├── requirements.txt
-├── requirements-lock.txt
-└── README.md
+從專案根目錄啟用既有的 Python 3.12 虛擬環境，在一般 WSL 終端機執行。GPU 步驟使用 CUDA BF16。
+
+```bash
+source .venv/bin/activate
+export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 MKL_NUM_THREADS=2
+export CUBLAS_WORKSPACE_CONFIG=:4096:8
+python scripts/check_environment.py --output outputs/environment_recheck.md
+python -m scripts.download_data
+python -m scripts.eda
+python -m scripts.prepare_data
+python -m scripts.train_baselines
+python -m scripts.benchmark
+python -m scripts.train_textcnn
+python -m scripts.error_analysis
+python -m scripts.check_inference
+python -m scripts.report_phase1
+python -m pytest -q
 ```
 
-Git tracks placeholder files for otherwise empty directories. Checkpoints remain ignored.
-Future reviewed experiment summaries, tables, and figures may be tracked in `reports/`.
-Datasets, virtual environments, model weights, credentials, caches, and large prediction
-files containing original comments must remain outside version control.
+`scripts.benchmark` 依序執行 smoke test、192 筆 memorization check 與 batch 32/64/128 測量。
+模型只使用 `data/splits/assignments.csv` 的 train/validation。兩個 YAML 控制固定 Seed 42、
+0.5 門檻及模型參數。測試檔只做資料驗證。分數基於 validation，Macro ROC-AUC 用六標籤等權平均，
+子集缺正例或負例時記為 undefined。AP 指的是 average precision。
+
+獨立推論讀取含 `id` 和 `comment_text` 的本機 CSV，輸出六個機率及二元預測。
+Checkpoint 內含詞表、模型設定、標籤順序與 precision policy。
+
+```bash
+python -m scripts.inference samples.csv --checkpoint checkpoints/best_model.pt --output outputs/predictions.csv
+```
+
+## 目錄與交付物
+
+| 路徑 | 內容 |
+| --- | --- |
+| `configs/` | 傳統基準與 TextCNN 設定 |
+| `src/` | 資料切分讀取、文字與詞表、重複稽核、統一指標與模型 |
+| `scripts/` | 依序執行的實驗入口 |
+| `tests/` | Padding、短文字、tokenizer 與指標回歸測試 |
+| `data/raw/` | 原始 gzip 檔、來源 revision 及 SHA-256 |
+| `data/processed/`、`data/splits/` | Train-only vocabulary 與固定 ID 切分 |
+| `outputs/eda/` | 資料驗證、EDA、切分及近似重複抽查 |
+| `outputs/baselines/`、`outputs/textcnn/` | Validation 預測、指標、GPU benchmark、訓練紀錄與推論一致性 |
+| `outputs/error_analysis/` | 長度、語言特徵、逐標籤錯誤及互補比較 |
+| `outputs/phase1_summary.md`、`outputs/baseline_comparison.csv`、`outputs/computational_cost.csv` | 實驗摘要、模型比較與實測成本 |
+| `checkpoints/` | 自訂 TextCNN best/last checkpoints 和 CPU 基準 |
+
+資料、原始留言抽查、預測結果、虛擬環境及 checkpoints 由 Git 忽略。範例錯誤與重複抽查的
+原文僅保存在本機 outputs。版本控制中的近似重複抽查備註使用配對雜湊和簡短描述。
 
 ## GitHub
 
@@ -117,4 +133,4 @@ changes. If `gh` is not found on your shell's PATH, invoke `~/.local/bin/gh` dir
 Browser authorization is completed by the account owner; do not put passwords or tokens
 in this repository.
 
-Stop after Phase 0 and wait for the next experiment instructions.
+Phase 1 以驗證集的基準與診斷作結。

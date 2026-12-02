@@ -1,0 +1,30 @@
+seed: 42
+threshold: 0.5
+preprocessing:
+  lowercase: false
+model:
+  name: textcnn
+  vocab_size: 20000
+  embedding_dim: 128
+  max_seq_len: 128
+  kernel_sizes: [3, 4, 5]
+  num_filters: 128
+  dropout: 0.3
+  num_classes: 6
+training:
+  batch_size: 64
+  learning_rate: 0.001
+  optimizer: adamw
+  weight_decay: 0.0
+  max_epochs: 20
+  early_stopping_patience: 3
+  loss: bce_with_logits
+  mixed_precision: true
+  cpu_threads: 2
+  num_workers: 0
+benchmark:
+  batch_sizes: [32, 64, 128]
+  warmup_steps: 8
+  timed_steps: 48
+  tiny_samples: 192
+  tiny_steps: 200

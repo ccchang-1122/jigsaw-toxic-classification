@@ -1,0 +1,22 @@
+seed: 42
+threshold: 0.5
+cpu_threads: 2
+word:
+  ngram_range: [1, 2]
+  min_df: 2
+  max_features: 100000
+  sublinear_tf: true
+  lowercase: false
+char:
+  analyzer: char
+  ngram_range: [3, 5]
+  min_df: 3
+  max_features: 100000
+  sublinear_tf: true
+  lowercase: false
+logistic_regression:
+  solver: liblinear
+  max_iter: 200
+  C: 1.0
+naive_bayes:
+  alpha: 1.0
