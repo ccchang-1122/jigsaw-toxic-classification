@@ -1,0 +1,15 @@
+{
+  "budget_seconds": 7200,
+  "tracked_compute_seconds": 1559.6388794799968,
+  "fit_and_timing_runs_seconds": 1476.1892387699972,
+  "other_measured_stages": {
+    "audit/phase1_audit.json": 1.5640248290001182,
+    "audit/cpu_replay.json": 11.877474183000231,
+    "threshold/protocol.json": 4.990844013998867,
+    "class_imbalance/analysis.json": 4.70142489600039,
+    "robustness/analysis.json": 11.182095481999568,
+    "inference/verification.json": 49.13377730600041
+  },
+  "within_budget": true,
+  "counting_scope": "Sum of serial measured runs/stages. Reused Phase 1 fit costs, code development, small uninstrumented reporting, and tool overhead are outside this total. Repeated-seed runs count once."
+}
