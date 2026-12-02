@@ -1,0 +1,47 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Dataset
+data/raw/*
+data/processed/*
+data/splits/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/splits/.gitkeep
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Experiment artifacts
+outputs/*
+!outputs/.gitkeep
+logs/
+runs/
+wandb/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Hugging Face cache
+.cache/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+*.tmp
+*.swp
