@@ -109,9 +109,7 @@ files containing original comments must remain outside version control.
 
 ## GitHub
 
-Target private repository: `ccchang-1122/jigsaw-toxic-classification`.
-The local branch is `main`. GitHub login, remote repository creation, and push are deferred
-at the user's request. Repository existence and visibility have not been confirmed.
+The project uses a private GitHub repository and the `main` branch. [ccchang-1122/jigsaw-toxic-classification](https://github.com/ccchang-1122/jigsaw-toxic-classification).
 Never force push or overwrite existing remote history.
 
 Phase 0 also installs the official GitHub CLI in `~/.local/bin/gh` without system package
