@@ -1,0 +1,9 @@
+protocol,label,ground_truth,group,rows,support,rate
+fixed,all_six,all,both_wrong,2328,31915,0.07294375685414382
+fixed,all_six,all,word_only_correct,222,31915,0.006955976813410622
+fixed,all_six,all,char_only_correct,356,31915,0.011154629484568385
+fixed,all_six,all,both_correct,29009,31915,0.9089456368478772
+cross_fitted,all_six,all,both_wrong,2232,31915,0.06993576688077706
+cross_fitted,all_six,all,word_only_correct,464,31915,0.014538618204605985
+cross_fitted,all_six,all,char_only_correct,570,31915,0.01785994046686511
+cross_fitted,all_six,all,both_correct,28649,31915,0.8976656744477518

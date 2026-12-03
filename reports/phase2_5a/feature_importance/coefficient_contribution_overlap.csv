@@ -1,0 +1,13 @@
+label,positive_top100_overlap,negative_top100_overlap,spearman_abs_coefficient_vs_mean_abs_contribution,model
+toxic,19,48,0.8875902558225457,word_lr
+severe_toxic,16,71,0.9687502613064904,word_lr
+obscene,19,49,0.9017738444740074,word_lr
+threat,19,58,0.9790089158920048,word_lr
+insult,24,56,0.9090152239734139,word_lr
+identity_hate,19,58,0.9586729883127757,word_lr
+toxic,14,38,0.8375684352241987,char_lr
+severe_toxic,7,66,0.8808785073125964,char_lr
+obscene,18,40,0.8378332123572109,char_lr
+threat,25,48,0.9194045917944517,char_lr
+insult,14,32,0.8423153146282035,char_lr
+identity_hate,5,62,0.8681519403728476,char_lr
