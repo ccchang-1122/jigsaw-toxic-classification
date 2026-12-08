@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "method": "Iterative multilabel stratification on exact SHA-256 groups, using label union per group",
+  "train_rows": 127656,
+  "validation_rows": 31915,
+  "validation_fraction": 0.20000501344229216,
+  "exact_group_count": 159571,
+  "sample_id_overlap": 0,
+  "exact_group_overlap": 0,
+  "normalized_overlap_distinct": 71,
+  "normalized_overlap_validation_rows": 77,
+  "near_candidate_pairs_cross_split": 20133,
+  "assignments_sha256": "1ade08eb2626eb2b07258fa60510c408c29f628776062eeff2d86a361edb6b7c"
+}

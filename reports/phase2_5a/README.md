@@ -20,3 +20,10 @@ python -m scripts.phase25a_report
 ```
 
 Local complete artifacts are under `outputs/phase2_5a/`. The sequential fit commands skip completed experiments and preserve independent logs and result records. Local sparse caches use memory-mapped CSR data, indices and row offsets. Historical 100k feature membership is verified before using shared counts. New fits only see the Phase 1 training split. The Phase 2 validation folds are reused for thresholds. The official test remains sealed.
+
+## Supplemental analyses
+
+- [Character occurrence and contribution audit](feature_importance/occurrence_audit/occurrence_summary.md)
+- [Within-word, boundary and cross-word factorial ablation](three_factor_ablation/factorial_summary.md)
+- [Absolute coefficient vs. document frequency](feature_importance/figures/coefficient_vs_document_frequency.png)
+- [Char vs. char_wb comparison](feature_capacity/figures/char_vs_char_wb.png)

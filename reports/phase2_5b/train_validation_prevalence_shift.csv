@@ -1,0 +1,7 @@
+label,delta_positive_rate,reference_scope,comparison_scope
+toxic,4.830220368109983e-06,development_train,validation
+severe_toxic,-3.131948366139059e-07,development_train,validation
+obscene,6.174307300155224e-06,development_train,validation
+threat,1.557285235403343e-05,development_train,validation
+insult,-1.7213443488768576e-05,development_train,validation
+identity_hate,-2.7588636077914563e-07,development_train,validation

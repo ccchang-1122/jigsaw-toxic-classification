@@ -1,0 +1,25 @@
+{
+  "rows_by_scope": {
+    "official_train": 159571,
+    "development_train": 127656,
+    "validation": 31915,
+    "validation_exclude_near": 30485,
+    "validation_exclude_phase1_union": 30424
+  },
+  "train_raw_sha256": "d27aedebd2e31e3203e667e5d162a17f14ae04a6e55a5894798a7d1902f4bbe5",
+  "split_sha256": "1ade08eb2626eb2b07258fa60510c408c29f628776062eeff2d86a361edb6b7c",
+  "observed_label_combinations": 41,
+  "official_train_legacy_label_combinations_match": true,
+  "official_train_legacy_cooccurrence_matrix_match": true,
+  "official_test_read": false,
+  "label_order": [
+    "toxic",
+    "severe_toxic",
+    "obscene",
+    "threat",
+    "insult",
+    "identity_hate"
+  ],
+  "duplicate_exclusions": "Prior Phase 2 overlap IDs, no resplitting",
+  "elapsed_seconds": 15.820212156999787
+}

@@ -1,6 +1,12 @@
 # Jigsaw Toxic Comment Classification
 
-目前進度為 **Phase 1 已完成**。
+目前進度為 **Phase 2.5B 已完成**。
+
+- [Phase 1](reports/phase1/phase1_summary.md) 彙整傳統基準、TextCNN 與驗證集錯誤分析。
+- [Phase 2](reports/phase2/phase2_summary.md) 比較序列長度、分類閾值、類別不平衡方法與跨 seed 穩定性。
+- [Phase 2.5A](reports/phase2_5a/README.md) 分析字元表示、字元特徵貢獻與三因子消融。
+- [Phase 2.5B](reports/phase2_5b/phase2_5b_summary.md) 分析標籤組合、共現關聯、資料切分與文字特徵。
+- Phase 2.5C 的資料增強實驗待進行。
 
 本專案研究英文留言的多標籤毒性分類。Phase 1 建立固定開發切分，完成四個傳統基準、自訂 TextCNN、驗證集錯誤分析及推論一致性檢查。官方 test 保留至後續獨立評估。
 

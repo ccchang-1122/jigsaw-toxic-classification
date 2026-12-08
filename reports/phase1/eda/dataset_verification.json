@@ -1,0 +1,161 @@
+{
+  "repo": "peu123/Jigsaw-Toxic-Comments",
+  "revision": "1660822c99da5227885af8ba3c72b3e7ca592359",
+  "sha256": {
+    "train.csv.gz": "d27aedebd2e31e3203e667e5d162a17f14ae04a6e55a5894798a7d1902f4bbe5",
+    "test.csv.gz": "40cd6891a0f9c33368943b1374c7efbdd1bb3b24cd8bea71429b9e8099383a70",
+    "test_labels.csv.gz": "cea0ae020fdd45fccad581a30494c93b47b3af70fc9b0bec4be9a3e50ccf54cc"
+  },
+  "files": {
+    "train.csv.gz": {
+      "rows": 159571,
+      "schema": {
+        "id": "string",
+        "comment_text": "string",
+        "toxic": "int64",
+        "severe_toxic": "int64",
+        "obscene": "int64",
+        "threat": "int64",
+        "insult": "int64",
+        "identity_hate": "int64"
+      },
+      "duplicate_ids": 0,
+      "missing_ids": 0,
+      "missing_or_empty_fields": 0,
+      "blank_including_whitespace": 0,
+      "text_with_replacement_character": 8,
+      "text_with_control_character": 1,
+      "labels": {
+        "toxic": {
+          "zero": 144277,
+          "one": 15294,
+          "minus_one": 0,
+          "missing_or_non_numeric": 0,
+          "other_invalid": 0
+        },
+        "severe_toxic": {
+          "zero": 157976,
+          "one": 1595,
+          "minus_one": 0,
+          "missing_or_non_numeric": 0,
+          "other_invalid": 0
+        },
+        "obscene": {
+          "zero": 151122,
+          "one": 8449,
+          "minus_one": 0,
+          "missing_or_non_numeric": 0,
+          "other_invalid": 0
+        },
+        "threat": {
+          "zero": 159093,
+          "one": 478,
+          "minus_one": 0,
+          "missing_or_non_numeric": 0,
+          "other_invalid": 0
+        },
+        "insult": {
+          "zero": 151694,
+          "one": 7877,
+          "minus_one": 0,
+          "missing_or_non_numeric": 0,
+          "other_invalid": 0
+        },
+        "identity_hate": {
+          "zero": 158166,
+          "one": 1405,
+          "minus_one": 0,
+          "missing_or_non_numeric": 0,
+          "other_invalid": 0
+        }
+      },
+      "binary_label_rows": 159571,
+      "all_minus_one_rows": 0,
+      "other_invalid_label_rows": 0
+    },
+    "test.csv.gz": {
+      "rows": 153164,
+      "schema": {
+        "id": "string",
+        "comment_text": "string"
+      },
+      "duplicate_ids": 0,
+      "missing_ids": 0,
+      "missing_or_empty_fields": 0,
+      "blank_including_whitespace": 1,
+      "text_with_replacement_character": 4,
+      "text_with_control_character": 1
+    },
+    "test_labels.csv.gz": {
+      "rows": 153164,
+      "schema": {
+        "id": "string",
+        "toxic": "int64",
+        "severe_toxic": "int64",
+        "obscene": "int64",
+        "threat": "int64",
+        "insult": "int64",
+        "identity_hate": "int64"
+      },
+      "duplicate_ids": 0,
+      "missing_ids": 0,
+      "labels": {
+        "toxic": {
+          "zero": 57888,
+          "one": 6090,
+          "minus_one": 89186,
+          "missing_or_non_numeric": 0,
+          "other_invalid": 0
+        },
+        "severe_toxic": {
+          "zero": 63611,
+          "one": 367,
+          "minus_one": 89186,
+          "missing_or_non_numeric": 0,
+          "other_invalid": 0
+        },
+        "obscene": {
+          "zero": 60287,
+          "one": 3691,
+          "minus_one": 89186,
+          "missing_or_non_numeric": 0,
+          "other_invalid": 0
+        },
+        "threat": {
+          "zero": 63767,
+          "one": 211,
+          "minus_one": 89186,
+          "missing_or_non_numeric": 0,
+          "other_invalid": 0
+        },
+        "insult": {
+          "zero": 60551,
+          "one": 3427,
+          "minus_one": 89186,
+          "missing_or_non_numeric": 0,
+          "other_invalid": 0
+        },
+        "identity_hate": {
+          "zero": 63266,
+          "one": 712,
+          "minus_one": 89186,
+          "missing_or_non_numeric": 0,
+          "other_invalid": 0
+        }
+      },
+      "binary_label_rows": 63978,
+      "all_minus_one_rows": 89186,
+      "other_invalid_label_rows": 0
+    }
+  },
+  "problems": [],
+  "test_label_id_match": true,
+  "train_test_id_overlap": 0,
+  "cross_official_exact": {
+    "distinct_texts": 0,
+    "train_rows": 0,
+    "test_rows": 0,
+    "labelled_test_rows": 0
+  },
+  "dataset_identity": "Pinned Jigsaw Toxic Comment Classification mirror; train contains all six expected labels and the test set has a separate ID-aligned label file."
+}

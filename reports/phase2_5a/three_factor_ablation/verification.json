@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "arms": [
+    "A0",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7"
+  ],
+  "matrix_width": 18000,
+  "matched_validation_rows": 31915,
+  "bootstrap_resamples": 400,
+  "seed": 42,
+  "analysis_seconds": 11.304258431000562
+}

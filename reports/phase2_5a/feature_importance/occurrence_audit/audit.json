@@ -1,0 +1,13 @@
+{
+  "training_rows": 127656,
+  "fitted_columns": 100000,
+  "sparse_nonzero_entries": 97948234,
+  "fitted_ngrams_counted_with_multiplicity": 135903377,
+  "examples_in_historical_sample": 40,
+  "example_sample_seed": 42,
+  "original_sample_documents": 12000,
+  "max_feature_mass_reconciliation_error": 1.8189894035458565e-11,
+  "validation": "Every CSR nonzero matched; lexical classification compared to historical code on every 257th row; label contribution sums reconcile.",
+  "seconds": 51.31412424100017,
+  "peak_rss_mib": 3067.98828125
+}

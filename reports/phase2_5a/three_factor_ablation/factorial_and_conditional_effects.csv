@@ -1,0 +1,126 @@
+family,contrast,metric,linear_contrast,delta,ci95_low,ci95_high,resamples,valid_resamples
+factorial,within_word,macro_roc_auc,-0.25×A0 +0.25×A1 -0.25×A2 -0.25×A3 +0.25×A4 +0.25×A5 -0.25×A6 +0.25×A7,0.12647477447182678,0.12470933485062966,0.12833170970225188,400,400
+factorial,within_word,macro_ap,-0.25×A0 +0.25×A1 -0.25×A2 -0.25×A3 +0.25×A4 +0.25×A5 -0.25×A6 +0.25×A7,0.16904244919692782,0.16023598452459514,0.17854031281385477,400,400
+factorial,within_word,macro_f1,-0.25×A0 +0.25×A1 -0.25×A2 -0.25×A3 +0.25×A4 +0.25×A5 -0.25×A6 +0.25×A7,0.1530111476780045,0.14206673108698226,0.1632716069829348,400,400
+factorial,within_word,cross_fitted_macro_f1,-0.25×A0 +0.25×A1 -0.25×A2 -0.25×A3 +0.25×A4 +0.25×A5 -0.25×A6 +0.25×A7,0.15652675407252398,0.14753336362212088,0.16610540572898222,400,400
+factorial,within_word,cross_fitted_micro_f1,-0.25×A0 +0.25×A1 -0.25×A2 -0.25×A3 +0.25×A4 +0.25×A5 -0.25×A6 +0.25×A7,0.19483764418124352,0.18989508304824168,0.20067610153585536,400,400
+factorial,word_boundary,macro_roc_auc,-0.25×A0 -0.25×A1 +0.25×A2 -0.25×A3 +0.25×A4 -0.25×A5 +0.25×A6 +0.25×A7,0.13044592947522357,0.12908604414029462,0.13183678553889414,400,400
+factorial,word_boundary,macro_ap,-0.25×A0 -0.25×A1 +0.25×A2 -0.25×A3 +0.25×A4 -0.25×A5 +0.25×A6 +0.25×A7,0.19059549405066814,0.1814434195106554,0.20173165766891826,400,400
+factorial,word_boundary,macro_f1,-0.25×A0 -0.25×A1 +0.25×A2 -0.25×A3 +0.25×A4 -0.25×A5 +0.25×A6 +0.25×A7,0.16518823834266105,0.15261399807574713,0.17996834838063758,400,400
+factorial,word_boundary,cross_fitted_macro_f1,-0.25×A0 -0.25×A1 +0.25×A2 -0.25×A3 +0.25×A4 -0.25×A5 +0.25×A6 +0.25×A7,0.1764657381386744,0.16751121679641887,0.18632095355341194,400,400
+factorial,word_boundary,cross_fitted_micro_f1,-0.25×A0 -0.25×A1 +0.25×A2 -0.25×A3 +0.25×A4 -0.25×A5 +0.25×A6 +0.25×A7,0.20524354003179526,0.2003617439130034,0.20959008938225177,400,400
+factorial,cross_word,macro_roc_auc,-0.25×A0 -0.25×A1 -0.25×A2 +0.25×A3 -0.25×A4 +0.25×A5 +0.25×A6 +0.25×A7,0.1088272772659257,0.10699948889158552,0.11084105318743218,400,400
+factorial,cross_word,macro_ap,-0.25×A0 -0.25×A1 -0.25×A2 +0.25×A3 -0.25×A4 +0.25×A5 +0.25×A6 +0.25×A7,0.10816358091398229,0.09979229668705367,0.11761376991951629,400,400
+factorial,cross_word,macro_f1,-0.25×A0 -0.25×A1 -0.25×A2 +0.25×A3 -0.25×A4 +0.25×A5 +0.25×A6 +0.25×A7,0.0728938490265799,0.06329631642437059,0.08340921879777136,400,400
+factorial,cross_word,cross_fitted_macro_f1,-0.25×A0 -0.25×A1 -0.25×A2 +0.25×A3 -0.25×A4 +0.25×A5 +0.25×A6 +0.25×A7,0.09817335095957463,0.08835950842301271,0.10726399192794138,400,400
+factorial,cross_word,cross_fitted_micro_f1,-0.25×A0 -0.25×A1 -0.25×A2 +0.25×A3 -0.25×A4 +0.25×A5 +0.25×A6 +0.25×A7,0.12282168011113048,0.11767218457677346,0.12721025012402423,400,400
+factorial,within_word × word_boundary,macro_roc_auc,+0.25×A0 -0.25×A1 -0.25×A2 +0.25×A3 +0.25×A4 -0.25×A5 -0.25×A6 +0.25×A7,-0.12411303530662121,-0.12514810763248876,-0.12299633417242341,400,400
+factorial,within_word × word_boundary,macro_ap,+0.25×A0 -0.25×A1 -0.25×A2 +0.25×A3 +0.25×A4 -0.25×A5 -0.25×A6 +0.25×A7,-0.15672357565400893,-0.1639707409034708,-0.15057344467796197,400,400
+factorial,within_word × word_boundary,macro_f1,+0.25×A0 -0.25×A1 -0.25×A2 +0.25×A3 +0.25×A4 -0.25×A5 -0.25×A6 +0.25×A7,-0.1359144294038943,-0.1438090089701427,-0.12730349888682752,400,400
+factorial,within_word × word_boundary,cross_fitted_macro_f1,+0.25×A0 -0.25×A1 -0.25×A2 +0.25×A3 +0.25×A4 -0.25×A5 -0.25×A6 +0.25×A7,-0.14306789685196913,-0.15053661081217307,-0.1356569051371902,400,400
+factorial,within_word × word_boundary,cross_fitted_micro_f1,+0.25×A0 -0.25×A1 -0.25×A2 +0.25×A3 +0.25×A4 -0.25×A5 -0.25×A6 +0.25×A7,-0.1857986428874311,-0.189759459469961,-0.18179445059920418,400,400
+factorial,within_word × cross_word,macro_roc_auc,+0.25×A0 -0.25×A1 +0.25×A2 -0.25×A3 -0.25×A4 +0.25×A5 -0.25×A6 +0.25×A7,-0.10978784844005646,-0.1110275390531315,-0.10829793092533777,400,400
+factorial,within_word × cross_word,macro_ap,+0.25×A0 -0.25×A1 +0.25×A2 -0.25×A3 -0.25×A4 +0.25×A5 -0.25×A6 +0.25×A7,-0.10747565301509451,-0.1132796169204037,-0.10246347800953097,400,400
+factorial,within_word × cross_word,macro_f1,+0.25×A0 -0.25×A1 +0.25×A2 -0.25×A3 -0.25×A4 +0.25×A5 -0.25×A6 +0.25×A7,-0.0844854690795987,-0.09081065705990438,-0.07827684193832446,400,400
+factorial,within_word × cross_word,cross_fitted_macro_f1,+0.25×A0 -0.25×A1 +0.25×A2 -0.25×A3 -0.25×A4 +0.25×A5 -0.25×A6 +0.25×A7,-0.09835768045687512,-0.10391054082493721,-0.09189147312443846,400,400
+factorial,within_word × cross_word,cross_fitted_micro_f1,+0.25×A0 -0.25×A1 +0.25×A2 -0.25×A3 -0.25×A4 +0.25×A5 -0.25×A6 +0.25×A7,-0.1296740349091462,-0.13271003124791256,-0.12613462502322625,400,400
+factorial,word_boundary × cross_word,macro_roc_auc,+0.25×A0 +0.25×A1 -0.25×A2 -0.25×A3 -0.25×A4 -0.25×A5 +0.25×A6 +0.25×A7,-0.11194317620819805,-0.11329872421486063,-0.11072560980420486,400,400
+factorial,word_boundary × cross_word,macro_ap,+0.25×A0 +0.25×A1 -0.25×A2 -0.25×A3 -0.25×A4 -0.25×A5 +0.25×A6 +0.25×A7,-0.11997685209805062,-0.12677536996399172,-0.11453958794543709,400,400
+factorial,word_boundary × cross_word,macro_f1,+0.25×A0 +0.25×A1 -0.25×A2 -0.25×A3 -0.25×A4 -0.25×A5 +0.25×A6 +0.25×A7,-0.0873855564077185,-0.09569008879449065,-0.08017711537541253,400,400
+factorial,word_boundary × cross_word,cross_fitted_macro_f1,+0.25×A0 +0.25×A1 -0.25×A2 -0.25×A3 -0.25×A4 -0.25×A5 +0.25×A6 +0.25×A7,-0.11560653211493133,-0.12149672455157406,-0.10875130440339423,400,400
+factorial,word_boundary × cross_word,cross_fitted_micro_f1,+0.25×A0 +0.25×A1 -0.25×A2 -0.25×A3 -0.25×A4 -0.25×A5 +0.25×A6 +0.25×A7,-0.1397572497971976,-0.14267379153642204,-0.136631676250311,400,400
+factorial,within_word × word_boundary × cross_word,macro_roc_auc,-0.25×A0 +0.25×A1 +0.25×A2 +0.25×A3 -0.25×A4 -0.25×A5 -0.25×A6 +0.25×A7,0.11042809769632866,0.10906968161697934,0.1114878666426437,400,400
+factorial,within_word × word_boundary × cross_word,macro_ap,-0.25×A0 +0.25×A1 +0.25×A2 +0.25×A3 -0.25×A4 -0.25×A5 -0.25×A6 +0.25×A7,0.10711654109372751,0.10232358815889056,0.11250236632842427,400,400
+factorial,within_word × word_boundary × cross_word,macro_f1,-0.25×A0 +0.25×A1 +0.25×A2 +0.25×A3 -0.25×A4 -0.25×A5 -0.25×A6 +0.25×A7,0.08657115463197619,0.0804024687236939,0.09434571001474976,400,400
+factorial,within_word × word_boundary × cross_word,cross_fitted_macro_f1,-0.25×A0 +0.25×A1 +0.25×A2 +0.25×A3 -0.25×A4 -0.25×A5 -0.25×A6 +0.25×A7,0.09720811789689915,0.09154221481755823,0.1030670534997652,400,400
+factorial,within_word × word_boundary × cross_word,cross_fitted_micro_f1,-0.25×A0 +0.25×A1 +0.25×A2 +0.25×A3 -0.25×A4 -0.25×A5 -0.25×A6 +0.25×A7,0.1297435389483682,0.12630509393912198,0.13282352049107177,400,400
+conditional,within_word | none (A1 − A0),macro_roc_auc,-1×A0 +1×A1,0.47080375591483303,0.467348036184096,0.47380241341027685,400,400
+conditional,within_word | none (A1 − A0),macro_ap,-1×A0 +1×A1,0.5403582189597589,0.522301009029809,0.5633499599785894,400,400
+conditional,within_word | none (A1 − A0),macro_f1,-1×A0 +1×A1,0.4599822007934737,0.44046829817111943,0.48095937247602233,400,400
+conditional,within_word | none (A1 − A0),cross_fitted_macro_f1,-1×A0 +1×A1,0.49516044927826736,0.47612527917714353,0.5126006932499672,400,400
+conditional,within_word | none (A1 − A0),cross_fitted_micro_f1,-1×A0 +1×A1,0.640053860926189,0.630084358857731,0.6487861134382693,400,400
+conditional,within_word | word_boundary (A4 − A2),macro_roc_auc,-1×A2 +1×A4,0.0017214899089335045,0.0004285381091916063,0.0031138812376001646,400,400
+conditional,within_word | word_boundary (A4 − A2),macro_ap,-1×A2 +1×A4,0.01267798546428578,0.005318348591739328,0.02044562317317519,400,400
+conditional,within_word | word_boundary (A4 − A2),macro_f1,-1×A2 +1×A4,0.015011032721732709,0.000488208736090357,0.027221291917605493,400,400
+conditional,within_word | word_boundary (A4 − A2),cross_fitted_macro_f1,-1×A2 +1×A4,0.014608419780530846,0.0034274910151146872,0.027693009141252202,400,400
+conditional,within_word | word_boundary (A4 − A2),cross_fitted_micro_f1,-1×A2 +1×A4,0.008969497254590508,0.003850315394902859,0.014627179620670628,400,400
+conditional,within_word | cross_word (A5 − A3),macro_roc_auc,-1×A3 +1×A5,0.030371863642062902,0.026617639589862997,0.034636662627718466,400,400
+conditional,within_word | cross_word (A5 − A3),macro_ap,-1×A3 +1×A5,0.11117383074211473,0.09671511472406323,0.12674869759247254,400,400
+conditional,within_word | cross_word (A5 − A3),macro_f1,-1×A3 +1×A5,0.11786895337032388,0.09874261734497748,0.13458234133808217,400,400
+conditional,within_word | cross_word (A5 − A3),cross_fitted_macro_f1,-1×A3 +1×A5,0.10402885257071887,0.08883251711624009,0.12001023541058112,400,400
+conditional,within_word | cross_word (A5 − A3),cross_fitted_micro_f1,-1×A3 +1×A5,0.12121871321116018,0.11156060233293481,0.13116433797127,400,400
+conditional,within_word | word_boundary + cross_word (A7 − A6),macro_roc_auc,-1×A6 +1×A7,0.003001988421477697,0.0017005331490639818,0.004514386746860388,400,400
+conditional,within_word | word_boundary + cross_word (A7 − A6),macro_ap,-1×A6 +1×A7,0.011959761621551879,0.0051895736882852685,0.018080435848744632,400,400
+conditional,within_word | word_boundary + cross_word (A7 − A6),macro_f1,-1×A6 +1×A7,0.01918240382648767,0.008211208266039577,0.030343397451997357,400,400
+conditional,within_word | word_boundary + cross_word (A7 − A6),cross_fitted_macro_f1,-1×A6 +1×A7,0.01230929466057884,0.0017360886489530911,0.022041289443749168,400,400
+conditional,within_word | word_boundary + cross_word (A7 − A6),cross_fitted_micro_f1,-1×A6 +1×A7,0.009108505333034422,0.003946758519984378,0.014710875509197176,400,400
+conditional,word_boundary | none (A2 − A0),macro_roc_auc,-1×A0 +1×A2,0.4769302386863713,0.4741792476425654,0.47922660773753684,400,400
+conditional,word_boundary | none (A2 − A0),macro_ap,-1×A0 +1×A2,0.5744124628964553,0.5551807677653908,0.598850939648149,400,400
+conditional,word_boundary | none (A2 − A0),macro_f1,-1×A0 +1×A2,0.4750593787862501,0.4549948998352984,0.4978971845820353,400,400
+conditional,word_boundary | none (A2 − A0),cross_fitted_macro_f1,-1×A0 +1×A2,0.532348285002474,0.5112987188848265,0.5506320486615175,400,400
+conditional,word_boundary | none (A2 − A0),cross_fitted_micro_f1,-1×A0 +1×A2,0.6605429716647921,0.6515347062430208,0.6691340356520696,400,400
+conditional,word_boundary | within_word (A4 − A1),macro_roc_auc,-1×A1 +1×A4,0.007847972680471771,0.0059959794308662,0.009945440751456688,400,400
+conditional,word_boundary | within_word (A4 − A1),macro_ap,-1×A1 +1×A4,0.046732229400982206,0.03489291432205848,0.058267781170978854,400,400
+conditional,word_boundary | within_word (A4 − A1),macro_f1,-1×A1 +1×A4,0.030088210714509123,0.011814388229728212,0.04779911974033147,400,400
+conditional,word_boundary | within_word (A4 − A1),cross_fitted_macro_f1,-1×A1 +1×A4,0.05179625550473754,0.040471242663923386,0.06471950494040135,400,400
+conditional,word_boundary | within_word (A4 − A1),cross_fitted_micro_f1,-1×A1 +1×A4,0.029458607993193664,0.022928905109611424,0.0361223442608226,400,400
+conditional,word_boundary | cross_word (A6 − A3),macro_roc_auc,-1×A3 +1×A6,0.03218769087731821,0.02865379988292429,0.03563827811587458,400,400
+conditional,word_boundary | cross_word (A6 − A3),macro_ap,-1×A3 +1×A6,0.12022567651289895,0.10725569286035139,0.13401499234578118,400,400
+conditional,word_boundary | cross_word (A6 − A3),macro_f1,-1×A3 +1×A6,0.12714595670686063,0.1096682930195975,0.1438266725538295,400,400
+conditional,word_boundary | cross_word (A6 − A3),cross_fitted_macro_f1,-1×A3 +1×A6,0.10671898497881299,0.0945522684272518,0.12139392030406837,400,400
+conditional,word_boundary | cross_word (A6 − A3),cross_fitted_micro_f1,-1×A3 +1×A6,0.1215413941736605,0.11227082760837619,0.13072541828290948,400,400
+conditional,word_boundary | within_word + cross_word (A7 − A5),macro_roc_auc,-1×A5 +1×A7,0.004817815656733004,0.003472276241682043,0.006388519091335031,400,400
+conditional,word_boundary | within_word + cross_word (A7 − A5),macro_ap,-1×A5 +1×A7,0.021011607392336096,0.01233491422588658,0.02931676534562746,400,400
+conditional,word_boundary | within_word + cross_word (A7 − A5),macro_f1,-1×A5 +1×A7,0.02845940716302442,0.010374740900556059,0.046538784353261184,400,400
+conditional,word_boundary | within_word + cross_word (A7 − A5),cross_fitted_macro_f1,-1×A5 +1×A7,0.014999427068672966,0.0042915724873729445,0.02579605191542255,400,400
+conditional,word_boundary | within_word + cross_word (A7 − A5),cross_fitted_micro_f1,-1×A5 +1×A7,0.009431186295534744,0.003653467627175419,0.014706235427667016,400,400
+conditional,cross_word | none (A3 − A0),macro_roc_auc,-1×A0 +1×A3,0.4409863996105087,0.4353893306645943,0.4463602425029105,400,400
+conditional,cross_word | none (A3 − A0),macro_ap,-1×A0 +1×A3,0.44273262712085504,0.42221728775988043,0.46688644341078755,400,400
+conditional,cross_word | none (A3 − A0),macro_f1,-1×A0 +1×A3,0.33133602914587335,0.314110383716033,0.35183256706658883,400,400
+conditional,cross_word | none (A3 − A0),cross_fitted_macro_f1,-1×A0 +1×A3,0.4093456814282803,0.3893428537372131,0.42610866204787745,400,400
+conditional,cross_word | none (A3 − A0),cross_fitted_micro_f1,-1×A0 +1×A3,0.5219965037658425,0.5109838264366308,0.5322144795536088,400,400
+conditional,cross_word | within_word (A5 − A1),macro_roc_auc,-1×A1 +1×A5,0.0005545073377385412,-0.0010143538439481598,0.0024234902023256492,400,400
+conditional,cross_word | within_word (A5 − A1),macro_ap,-1×A1 +1×A5,0.013548238903210885,0.0005434065705639452,0.02601554272466505,400,400
+conditional,cross_word | within_word (A5 − A1),macro_f1,-1×A1 +1×A5,-0.010777218277276457,-0.025229627005853666,0.003664033053972251,400,400
+conditional,cross_word | within_word (A5 − A1),cross_fitted_macro_f1,-1×A1 +1×A5,0.018214084720731827,0.00033964807159732465,0.03224833168365886,400,400
+conditional,cross_word | within_word (A5 − A1),cross_fitted_micro_f1,-1×A1 +1×A5,0.0031613560508136906,-0.0035222187343750154,0.009459345789230116,400,400
+conditional,cross_word | word_boundary (A6 − A2),macro_roc_auc,-1×A2 +1×A6,-0.003756148198544418,-0.004734911780638218,-0.002870604382750408,400,400
+conditional,cross_word | word_boundary (A6 − A2),macro_ap,-1×A2 +1×A6,-0.011454159262701324,-0.01827618142204444,-0.005290439643859927,400,400
+conditional,cross_word | word_boundary (A6 − A2),macro_f1,-1×A2 +1×A6,-0.016577392933516122,-0.03199678621686285,-0.002352381669846637,400,400
+conditional,cross_word | word_boundary (A6 − A2),cross_fitted_macro_f1,-1×A2 +1×A6,-0.016283618595380744,-0.027457998394271772,-0.004984924001747332,400,400
+conditional,cross_word | word_boundary (A6 − A2),cross_fitted_micro_f1,-1×A2 +1×A6,-0.017005073725289144,-0.022376574133232408,-0.011986422464950661,400,400
+conditional,cross_word | within_word + word_boundary (A7 − A4),macro_roc_auc,-1×A4 +1×A7,-0.0024756496860002253,-0.00316469895269631,-0.0018515898379297352,400,400
+conditional,cross_word | within_word + word_boundary (A7 − A4),macro_ap,-1×A4 +1×A7,-0.012172383105435225,-0.018451766121619827,-0.0064172461955434475,400,400
+conditional,cross_word | within_word + word_boundary (A7 − A4),macro_f1,-1×A4 +1×A7,-0.01240602182876116,-0.026511615475939415,0.0032940496360758026,400,400
+conditional,cross_word | within_word + word_boundary (A7 − A4),cross_fitted_macro_f1,-1×A4 +1×A7,-0.01858274371533275,-0.028643482901353844,-0.009639397197021674,400,400
+conditional,cross_word | within_word + word_boundary (A7 − A4),cross_fitted_micro_f1,-1×A4 +1×A7,-0.01686606564684523,-0.02205305018430168,-0.012248060958099789,400,400
+interaction_difference,within_word × word_boundary | none,macro_roc_auc,+1×A0 -1×A1 -1×A2 +1×A4,-0.46908226600589964,-0.47202735191821243,-0.46557007794481947,400,400
+interaction_difference,within_word × word_boundary | none,macro_ap,+1×A0 -1×A1 -1×A2 +1×A4,-0.527680233495473,-0.5494561431899745,-0.5109715934593635,400,400
+interaction_difference,within_word × word_boundary | none,macro_f1,+1×A0 -1×A1 -1×A2 +1×A4,-0.444971168071741,-0.4705071393009641,-0.4217243370343539,400,400
+interaction_difference,within_word × word_boundary | none,cross_fitted_macro_f1,+1×A0 -1×A1 -1×A2 +1×A4,-0.48055202949773657,-0.502244376950274,-0.45978743661326366,400,400
+interaction_difference,within_word × word_boundary | none,cross_fitted_micro_f1,+1×A0 -1×A1 -1×A2 +1×A4,-0.6310843636715985,-0.6413087316017606,-0.62077337336462,400,400
+interaction_difference,within_word × word_boundary | cross_word,macro_roc_auc,+1×A3 -1×A5 -1×A6 +1×A7,-0.027369875220585094,-0.03065162290247452,-0.024155066638147774,400,400
+interaction_difference,within_word × word_boundary | cross_word,macro_ap,+1×A3 -1×A5 -1×A6 +1×A7,-0.09921406912056285,-0.11236067220942678,-0.08698711426147367,400,400
+interaction_difference,within_word × word_boundary | cross_word,macro_f1,+1×A3 -1×A5 -1×A6 +1×A7,-0.09868654954383627,-0.11891668487532304,-0.07801864079857206,400,400
+interaction_difference,within_word × word_boundary | cross_word,cross_fitted_macro_f1,+1×A3 -1×A5 -1×A6 +1×A7,-0.09171955791013997,-0.1061740062436482,-0.07675833794103412,400,400
+interaction_difference,within_word × word_boundary | cross_word,cross_fitted_micro_f1,+1×A3 -1×A5 -1×A6 +1×A7,-0.11211020787812576,-0.12228049539452189,-0.10218178730535883,400,400
+interaction_difference,within_word × cross_word | none,macro_roc_auc,+1×A0 -1×A1 -1×A3 +1×A5,-0.44043189227277024,-0.4451064616556597,-0.4345472061144104,400,400
+interaction_difference,within_word × cross_word | none,macro_ap,+1×A0 -1×A1 -1×A3 +1×A5,-0.42918438821764415,-0.45020260541428925,-0.4114945139844698,400,400
+interaction_difference,within_word × cross_word | none,macro_f1,+1×A0 -1×A1 -1×A3 +1×A5,-0.34211324742314986,-0.36678252508262976,-0.3222995263408478,400,400
+interaction_difference,within_word × cross_word | none,cross_fitted_macro_f1,+1×A0 -1×A1 -1×A3 +1×A5,-0.3911315967075485,-0.41016359984968614,-0.3701196473129335,400,400
+interaction_difference,within_word × cross_word | none,cross_fitted_micro_f1,+1×A0 -1×A1 -1×A3 +1×A5,-0.5188351477150288,-0.530137911943702,-0.5070004129623384,400,400
+interaction_difference,within_word × cross_word | word_boundary,macro_roc_auc,+1×A2 -1×A4 -1×A6 +1×A7,0.0012804985125441926,0.0006265081561407093,0.00195866292879534,400,400
+interaction_difference,within_word × cross_word | word_boundary,macro_ap,+1×A2 -1×A4 -1×A6 +1×A7,-0.0007182238427339005,-0.0066703231797042815,0.005548128415720246,400,400
+interaction_difference,within_word × cross_word | word_boundary,macro_f1,+1×A2 -1×A4 -1×A6 +1×A7,0.004171371104754962,-0.00941004545397076,0.018733052242389713,400,400
+interaction_difference,within_word × cross_word | word_boundary,cross_fitted_macro_f1,+1×A2 -1×A4 -1×A6 +1×A7,-0.0022991251199520057,-0.016640568374340508,0.010719829250801734,400,400
+interaction_difference,within_word × cross_word | word_boundary,cross_fitted_micro_f1,+1×A2 -1×A4 -1×A6 +1×A7,0.00013900807844391405,-0.006153507704052041,0.0062553132019018765,400,400
+interaction_difference,word_boundary × cross_word | none,macro_roc_auc,+1×A0 -1×A2 -1×A3 +1×A6,-0.4447425478090531,-0.44938535041091837,-0.43969331323703825,400,400
+interaction_difference,word_boundary × cross_word | none,macro_ap,+1×A0 -1×A2 -1×A3 +1×A6,-0.45418678638355636,-0.47653337856122885,-0.43513498645562737,400,400
+interaction_difference,word_boundary × cross_word | none,macro_f1,+1×A0 -1×A2 -1×A3 +1×A6,-0.3479134220793894,-0.3713100799176794,-0.32817552655164195,400,400
+interaction_difference,word_boundary × cross_word | none,cross_fitted_macro_f1,+1×A0 -1×A2 -1×A3 +1×A6,-0.42562930002366095,-0.4446411136419329,-0.40483191357762655,400,400
+interaction_difference,word_boundary × cross_word | none,cross_fitted_micro_f1,+1×A0 -1×A2 -1×A3 +1×A6,-0.5390015774911316,-0.548874457616802,-0.5284063260841341,400,400
+interaction_difference,word_boundary × cross_word | within_word,macro_roc_auc,+1×A1 -1×A4 -1×A5 +1×A7,-0.0030301570237387665,-0.004748698643531182,-0.0016822118070700903,400,400
+interaction_difference,word_boundary × cross_word | within_word,macro_ap,+1×A1 -1×A4 -1×A5 +1×A7,-0.02572062200864611,-0.03613218979936446,-0.015080865543839223,400,400
+interaction_difference,word_boundary × cross_word | within_word,macro_f1,+1×A1 -1×A4 -1×A5 +1×A7,-0.0016288035514847032,-0.021291905719500282,0.0178033877416519,400,400
+interaction_difference,word_boundary × cross_word | within_word,cross_fitted_macro_f1,+1×A1 -1×A4 -1×A5 +1×A7,-0.03679682843606458,-0.050318808373922094,-0.02171126233503608,400,400
+interaction_difference,word_boundary × cross_word | within_word,cross_fitted_micro_f1,+1×A1 -1×A4 -1×A5 +1×A7,-0.02002742169765892,-0.026941386853978126,-0.01269014262050857,400,400

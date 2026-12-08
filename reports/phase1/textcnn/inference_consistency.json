@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "samples": 40,
+  "checks": {
+    "ids": true,
+    "token_ids": true,
+    "lengths": true,
+    "labels": true,
+    "ground_truth_ordering": true,
+    "vocabulary": true,
+    "preprocessing": true,
+    "architecture": true,
+    "weights": true,
+    "precision": true,
+    "eval_mode": true,
+    "inference_mode": true,
+    "cli_csv_ids": true,
+    "cli_csv_probabilities_match_trace": true,
+    "cli_csv_threshold": true
+  },
+  "max_abs_logit_delta": 0.0,
+  "max_abs_probability_delta": 0.0,
+  "logit_tolerance": {
+    "atol": 0.008,
+    "rtol": 0.008
+  },
+  "probability_tolerance": {
+    "atol": 0.002,
+    "rtol": 0.002
+  },
+  "logits_close": true,
+  "probabilities_close": true,
+  "threshold": 0.5,
+  "prediction_disagreements": 0,
+  "probabilities_within_0.002_of_threshold": 0,
+  "threshold_disagreement_details": []
+}

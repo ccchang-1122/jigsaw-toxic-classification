@@ -1,0 +1,6 @@
+scope,rows,unique_ids,exact_text_duplicate_rows_beyond_first,blank_text_rows,nonbinary_label_rows
+official_train,159571,159571,0,0,0
+development_train,127656,127656,0,0,0
+validation,31915,31915,0,0,0
+validation_exclude_near,30485,30485,0,0,0
+validation_exclude_phase1_union,30424,30424,0,0,0
